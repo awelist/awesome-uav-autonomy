@@ -81,6 +81,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [ArduPilot SITL](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html)
 - [RotorS Simulator](https://github.com/ethz-asl/rotors_simulator) – Research-grade UAV simulator for ROS.
 - [Flightmare](https://github.com/uzh-rpg/flightmare) – GPU-accelerated physics & RL training.
+- [drone-autonomy-sim](https://github.com/sajidkabir/drone-autonomy-sim) - Onboard drone autonomy simulation: A* path planning, in-flight replanning, battery-aware return-to-home, explainable decision log. Python, MIT.
 
 ## Communication, Middleware & Ground Systems
 
