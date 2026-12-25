@@ -104,6 +104,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [VOXL Avoidance](https://modalai.com/pages/voxl) – Qualcomm-based perception/avoidance.
 - [ROS Costmap_2D](https://wiki.ros.org/costmap_2d) – Local obstacle maps for avoidance.
 - [Safety Pilot / Failsafe Modules](https://docs.px4.io/main/en/config/safety.html)
+- [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency Rust neuro-symbolic safety-envelope constraint verifier (288.9 ns/op) with C-ABI FFI and ROS 2 wrapper for real-time autonomous control loops.
 
 ## Datasets
 
