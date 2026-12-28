@@ -81,6 +81,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [ArduPilot SITL](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html)
 - [RotorS Simulator](https://github.com/ethz-asl/rotors_simulator) – Research-grade UAV simulator for ROS.
 - [Flightmare](https://github.com/uzh-rpg/flightmare) – GPU-accelerated physics & RL training.
+- [Kestrel Autonomy](https://github.com/Darthh/kestrel-autonomy) – Open-source simulator for GPS-denied UAV navigation and mission autonomy, with GNSS jamming and spoofing, sensor faults, visual odometry and Monte Carlo testing.
 
 ## Communication, Middleware & Ground Systems
 
