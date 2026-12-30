@@ -44,6 +44,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [AirSim Autonomy Stack](https://github.com/microsoft/AirSim) – Interfaces for perception & planning.
 - [Auterion Skynode](https://auterion.com/) – Enterprise PX4-based autonomy platform.
 - [DroneCore](https://github.com/Dronecode/DroneCore) – SDK for PX4-based drones.
+- [FlightLang](https://github.com/flightlang/flightlang) – Domain-specific language for UAV mission and autonomy workflows.
 - [OpenPilot Research Frameworks](https://github.com/openpilot) – (Various autonomy components)
 
 ## Perception, Mapping & SLAM
@@ -86,8 +87,10 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [MAVSDK](https://github.com/mavlink/MAVSDK) – MAVLink SDK for autonomous missions.
 - [MAVROS](https://github.com/mavlink/mavros) – ROS bridge for MAVLink.
+- [Meala](https://github.com/mealadev/meala) – Flight log database and cross-stack telemetry normalizer for ArduPilot, PX4, and INAV.
 - [QGroundControl](https://github.com/mavlink/qgroundcontrol) – Mission planning, control, telemetry.
 - [Mission Planner (ArduPilot)](https://github.com/ArduPilot/MissionPlanner)
+- [uloghaul](https://github.com/mealadev/uloghaul) – Automated MAVLink FTP flight log downloader and ingest pipeline for PX4 and ArduPilot.
 
 ## Swarm Intelligence & Multi-Agent Systems
 
@@ -101,6 +104,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [PX4 Collision Prevention](https://docs.px4.io/main/en/computer_vision/collision_prevention.html)
 - [ArduPilot Rangefinder + Avoidance APIs](https://ardupilot.org/copter/docs/ac2_simple_avoidance.html)
+- [fencec](https://github.com/mealadev/fencec) – Compiler for clipping GeoJSON no-fly zones into MAVLink geofences and Lua scripts.
+- [flightcheck](https://github.com/mealadev/flightcheck) – Automated post-flight diagnostics for vibration, EKF, and failsafe checks.
 - [VOXL Avoidance](https://modalai.com/pages/voxl) – Qualcomm-based perception/avoidance.
 - [ROS Costmap_2D](https://wiki.ros.org/costmap_2d) – Local obstacle maps for avoidance.
 - [Safety Pilot / Failsafe Modules](https://docs.px4.io/main/en/config/safety.html)
@@ -138,6 +143,9 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Awesome Computer Vision](https://github.com/awelist/awesome-computer-vision)
 - [Awesome Reinforcement Learning](https://github.com/awelist/awesome-reinforcement-learning)
 - [Awesome Autonomous Systems](https://github.com/awelist/awesome-autonomous-systems)
+- [Awesome Flight Log Analysis](https://github.com/awelist/awesome-flight-log-analysis)
+- [Awesome UAV Root Cause Analysis](https://github.com/awelist/awesome-uav-root-cause-analysis)
+- [Awesome UAV Flight Test Planning](https://github.com/awelist/awesome-uav-flight-test-planning)
 
 ## Contribute
 
